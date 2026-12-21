@@ -13,7 +13,7 @@
 		"typescript": "^7.0.2"
 	},
 	"optionalDependencies": {
-		"@electric-sql/pglite": "^0.5.8",
+		"@electric-sql/pglite": "^0.6.3",
 		"mysql2": "^3.24.5",
 		"roxify": "^1.16.18"
 	},
